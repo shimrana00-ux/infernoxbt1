@@ -11,7 +11,7 @@ Automation tools behind The Wealth Playbook YouTube channel (@greatnesshimmy1), 
 Built with Python 3. No frameworks, no paid APIs.
 
 ## Apps by Shimran Alam
-Live tools built with Gemini Canvas, each tested and working:
+Live tools built by Shimran Alam, each tested and working:
 
 | App | What it does | Open |
 |---|---|---|
