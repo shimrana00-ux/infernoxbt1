@@ -28,3 +28,6 @@ Live tools built with Gemini Canvas, each tested and working:
 | TokenGate SaaS | LLM cost router and PII guardrail simulator | https://share.gemini.google/f1QWKTbir8zm |
 | Particle Manipulation Studio | 2,500-particle attractor/repulsor/vortex sim | https://share.gemini.google/f10DxxhOAv2l |
 | APEX STACK Command Center | LLM router, dev tools, encrypted vault, physics lab in one page | https://share.gemini.google/obcBa8fNG54U |
+
+## Animated demos
+All 13 app demos are in the demos folder, fast and visual, action in frame one.
