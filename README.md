@@ -25,3 +25,5 @@ Live tools built with Gemini Canvas, each tested and working:
 | Smart File Sorter | Bulk file renaming and sorting | https://share.gemini.google/gUfeWVKSerIj |
 | Markdown Journal | Journal in Markdown | https://share.gemini.google/bz2tM0TNt8Jb |
 | Media Timestamp Note-Taker | Timestamped notes on video/audio, export Markdown | https://share.gemini.google/vDERsXlC8NJ4 |
+| TokenGate SaaS | LLM cost router and PII guardrail simulator | https://share.gemini.google/f1QWKTbir8zm |
+| Particle Manipulation Studio | 2,500-particle attractor/repulsor/vortex sim | https://share.gemini.google/f10DxxhOAv2l |
