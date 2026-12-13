@@ -9,3 +9,19 @@ Automation tools behind The Wealth Playbook YouTube channel (@greatnesshimmy1), 
 - **topics_used.txt** — the running list of covered topics the dedupe checker reads.
 
 Built with Python 3. No frameworks, no paid APIs.
+
+## Apps by Shimran Alam
+Live tools built with Gemini Canvas, each tested and working:
+
+| App | What it does | Open |
+|---|---|---|
+| Receipt & Warranty Vault | Track purchases and warranty dates | https://share.gemini.google/OtGMBMDFBV41 |
+| Encrypted Clipboard Vault | Save text snippets in a vault | https://share.gemini.google/1Yblp6WQB6M3 |
+| Subscription Auditor | Track subscriptions and renewals | https://share.gemini.google/N2VPjHc07EUS |
+| Visual Workflow Builder | Text pipelines: dedupe, sort, transform | https://share.gemini.google/JgoMpV82kdOg |
+| Workspace Session Manager | Save grouped workspace links | https://share.gemini.google/stpTarSoz4LS |
+| Spaced Repetition Flashcards | Flashcard review that sticks | https://share.gemini.google/cNlSAC22hTIZ |
+| Minimalist Habit Ledger | Weekly habit grid | https://share.gemini.google/qShroqpI7QTT |
+| Smart File Sorter | Bulk file renaming and sorting | https://share.gemini.google/gUfeWVKSerIj |
+| Markdown Journal | Journal in Markdown | https://share.gemini.google/bz2tM0TNt8Jb |
+| Media Timestamp Note-Taker | Timestamped notes on video/audio, export Markdown | https://share.gemini.google/vDERsXlC8NJ4 |
