@@ -4,30 +4,29 @@ Automation tools behind The Wealth Playbook YouTube channel (@greatnesshimmy1), 
 
 ## Tools
 
-- **dedupe.py** — checks a new video topic against everything already posted, so the channel never repeats itself.
-- **captions.py** — turns a script and voiceover into word-timed karaoke captions (.ass) for 1080x1920 Shorts.
-- **topics_used.txt** — the running list of covered topics the dedupe checker reads.
+- **dedupe.py** checks a new video topic against everything already posted, so the channel never repeats itself.
+- **captions.py** turns a script and voiceover into word-timed karaoke captions (.ass) for 1080x1920 Shorts.
+- **topics_used.txt** is the running list of covered topics the dedupe checker reads.
 
 Built with Python 3. No frameworks, no paid APIs.
 
 ## Apps by Shimran Alam
-Live tools built by Shimran Alam, each tested and working:
 
-| App | What it does | Open |
+| App | What it does | Repository |
 |---|---|---|
-| Receipt & Warranty Vault | Track purchases and warranty dates | https://share.gemini.google/OtGMBMDFBV41 |
-| Encrypted Clipboard Vault | Save text snippets in a vault | https://share.gemini.google/1Yblp6WQB6M3 |
-| Subscription Auditor | Track subscriptions and renewals | https://share.gemini.google/N2VPjHc07EUS |
-| Visual Workflow Builder | Text pipelines: dedupe, sort, transform | https://share.gemini.google/JgoMpV82kdOg |
-| Workspace Session Manager | Save grouped workspace links | https://share.gemini.google/stpTarSoz4LS |
-| Spaced Repetition Flashcards | Flashcard review that sticks | https://share.gemini.google/cNlSAC22hTIZ |
-| Minimalist Habit Ledger | Weekly habit grid | https://share.gemini.google/qShroqpI7QTT |
-| Smart File Sorter | Bulk file renaming and sorting | https://share.gemini.google/gUfeWVKSerIj |
-| Markdown Journal | Journal in Markdown | https://share.gemini.google/bz2tM0TNt8Jb |
-| Media Timestamp Note-Taker | Timestamped notes on video/audio, export Markdown | https://share.gemini.google/vDERsXlC8NJ4 |
-| TokenGate SaaS | LLM cost router and PII guardrail simulator | https://share.gemini.google/f1QWKTbir8zm |
-| Particle Manipulation Studio | 2,500-particle attractor/repulsor/vortex sim | https://share.gemini.google/f10DxxhOAv2l |
-| APEX STACK Command Center | LLM router, dev tools, encrypted vault, physics lab in one page | https://share.gemini.google/obcBa8fNG54U |
+| Receipt & Warranty Vault | Track purchases and warranty dates | [receipt-vault](https://github.com/shimrana00-ux/receipt-vault) |
+| Encrypted Clipboard Vault | Save text snippets in a vault | [clipboard-vault](https://github.com/shimrana00-ux/clipboard-vault) |
+| Subscription Auditor | Track subscriptions and renewals | [subscription-auditor](https://github.com/shimrana00-ux/subscription-auditor) |
+| Visual Workflow Builder | Text pipelines: dedupe, sort, transform | [workflow-builder](https://github.com/shimrana00-ux/workflow-builder) |
+| Workspace Session Manager | Save grouped workspace links | [session-manager](https://github.com/shimrana00-ux/session-manager) |
+| Spaced Repetition Flashcards | Flashcard review that sticks | [flashcards](https://github.com/shimrana00-ux/flashcards) |
+| Minimalist Habit Ledger | Weekly habit grid | [habit-ledger](https://github.com/shimrana00-ux/habit-ledger) |
+| Smart File Sorter | Bulk file renaming and sorting | [file-sorter](https://github.com/shimrana00-ux/file-sorter) |
+| Markdown Journal | Journal in Markdown | [markdown-journal](https://github.com/shimrana00-ux/markdown-journal) |
+| Media Timestamp Note-Taker | Timestamped notes on video and audio, export Markdown | [timestamp-notes](https://github.com/shimrana00-ux/timestamp-notes) |
+| TokenGate | LLM cost router and PII guardrail proxy | [tokengate](https://github.com/shimrana00-ux/tokengate) |
+| Particle Manipulation Studio | 2,500-particle attractor, repulsor, and vortex sim | [particle-studio](https://github.com/shimrana00-ux/particle-studio) |
+| APEX STACK Command Center | LLM router, dev tools, encrypted vault, and physics lab in one page | [apex-command-center](https://github.com/shimrana00-ux/apex-command-center) |
 
 ## Animated demos
-All 13 app demos are in the demos folder, fast and visual, action in frame one.
+Short animated demos for the apps are in the [demos](demos/) folder.
