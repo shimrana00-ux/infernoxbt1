@@ -1,33 +1,41 @@
 # The Wealth Playbook Toolkit
 
-Automation tools behind The Wealth Playbook YouTube channel (@greatnesshimmy1), by Shimran Alam.
+Automation tools behind The Wealth Playbook YouTube channel, by Shimran Alam.
 
-## Tools
+## Creator tools
 
-- **dedupe.py** — checks a new video topic against everything already posted, so the channel never repeats itself.
-- **captions.py** — turns a script and voiceover into word-timed karaoke captions (.ass) for 1080x1920 Shorts.
-- **topics_used.txt** — the running list of covered topics the dedupe checker reads.
+- **dedupe.py** — checks a new video topic against the existing topic history.
+- **captions.py** — turns scripts and voiceovers into word-timed captions for vertical Shorts.
+- **topics_used.txt** — the running list of covered topics.
 
-Built with Python 3. No frameworks, no paid APIs.
+Built with Python 3. No frameworks or paid APIs.
 
-## Apps by Shimran Alam
-Live tools built by Shimran Alam, each tested and working:
+## Browser apps catalog
 
-| App | What it does | Open |
+The original app list used Gemini share links. Those links are being retired in favor of independent browser-native builds. A project is only marked **browser build in review** when its source and hosting workflow have actually been added to its repository. Draft builds are not yet public live websites.
+
+| App | Current status | Source / review |
 |---|---|---|
-| Receipt & Warranty Vault | Track purchases and warranty dates | https://share.gemini.google/OtGMBMDFBV41 |
-| Encrypted Clipboard Vault | Save text snippets in a vault | https://share.gemini.google/1Yblp6WQB6M3 |
-| Subscription Auditor | Track subscriptions and renewals | https://share.gemini.google/N2VPjHc07EUS |
-| Visual Workflow Builder | Text pipelines: dedupe, sort, transform | https://share.gemini.google/JgoMpV82kdOg |
-| Workspace Session Manager | Save grouped workspace links | https://share.gemini.google/stpTarSoz4LS |
-| Spaced Repetition Flashcards | Flashcard review that sticks | https://share.gemini.google/cNlSAC22hTIZ |
-| Minimalist Habit Ledger | Weekly habit grid | https://share.gemini.google/qShroqpI7QTT |
-| Smart File Sorter | Bulk file renaming and sorting | https://share.gemini.google/gUfeWVKSerIj |
-| Markdown Journal | Journal in Markdown | https://share.gemini.google/bz2tM0TNt8Jb |
-| Media Timestamp Note-Taker | Timestamped notes on video/audio, export Markdown | https://share.gemini.google/vDERsXlC8NJ4 |
-| TokenGate SaaS | LLM cost router and PII guardrail simulator | https://share.gemini.google/f1QWKTbir8zm |
-| Particle Manipulation Studio | 2,500-particle attractor/repulsor/vortex sim | https://share.gemini.google/f10DxxhOAv2l |
-| APEX STACK Command Center | LLM router, dev tools, encrypted vault, physics lab in one page | https://share.gemini.google/obcBa8fNG54U |
+| Receipt & Warranty Vault | Not yet migrated | Standalone build pending |
+| Encrypted Clipboard Vault | Not yet migrated | Standalone build pending |
+| Subscription Auditor | Browser build in review | [Draft PR #2](https://github.com/shimrana00-ux/subscription-auditor/pull/2) |
+| Visual Workflow Builder | Not yet migrated | Standalone build pending |
+| Workspace Session Manager | Not yet migrated | Standalone build pending |
+| Spaced Repetition Flashcards | Not yet migrated | Standalone build pending |
+| Minimalist Habit Ledger | Not yet migrated | Standalone build pending |
+| Smart File Sorter | Not yet migrated | Standalone build pending |
+| Markdown Journal | Not yet migrated | Standalone build pending |
+| Media Timestamp Note-Taker | Not yet migrated | Standalone build pending |
+| TokenGate | Browser simulator in review; backend remains a local prototype | [Draft PR #2](https://github.com/shimrana00-ux/tokengate/pull/2) |
+| Particle Manipulation Studio | Experiment source in review | [Graphics & Physics Lab PR #2](https://github.com/shimrana00-ux/graphics-physics-lab/pull/2) |
+| APEX STACK Command Center | Not yet migrated | Standalone build pending |
 
-## Animated demos
-All 13 app demos are in the demos folder, fast and visual, action in frame one.
+## Other standalone browser projects
+
+- [APEX STACK](https://github.com/shimrana00-ux/apex-stack) — existing tower-stacking game; browser-hosting polish in [draft PR #2](https://github.com/shimrana00-ux/apex-stack/pull/2).
+- [Graphics & Physics Lab](https://github.com/shimrana00-ux/graphics-physics-lab) — interactive visual experiments; [draft PR #2](https://github.com/shimrana00-ux/graphics-physics-lab/pull/2).
+- [Independent 2048 game collection](https://github.com/shimrana00-ux/games-2048-collection) — arcade hub work in [draft PR #2](https://github.com/shimrana00-ux/games-2048-collection/pull/2).
+
+## Important
+
+Draft pull requests are not merged or deployed. No app should be described as publicly live until its deployment has been verified. The aim is to make every project open directly in a normal browser, without requiring Google Canvas.
