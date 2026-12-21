@@ -30,3 +30,5 @@ Built with Python 3. No frameworks, no paid APIs.
 
 ## Animated demos
 Short animated demos for the apps are in the [demos](demos/) folder.
+
+**Play:** https://shimrana00-ux.github.io/infernoxbt1/
