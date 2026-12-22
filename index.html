@@ -1,7 +1,124 @@
 <!DOCTYPE html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>InfernoXBT Toolkit — Shimran Alam</title><meta name="description" content="Trading screens, a payoff sandbox, and the long-term playbook.">
-<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.55}header,main,footer{max-width:1080px;margin:auto;padding:28px 20px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}.card{padding:18px;border-radius:14px;animation:rise .5s both}@keyframes rise{from{opacity:0;transform:translateY(8px)}}.btn{display:inline-block;padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:650}.note{font-size:.88em;opacity:.75}h1{font-size:clamp(2rem,5vw,3.2rem);margin:.1em 0}.tag{font-size:1.15rem}body{background:#0a0f0d;color:#d7f0dd;font-family:ui-monospace,Menlo,Consolas,monospace}.kicker{letter-spacing:.2em;text-transform:uppercase;color:#4ade80;font-weight:700}.card,.panel{background:#101814;border:1px solid #1f3a2a}.panel{padding:18px;border-radius:14px;margin-bottom:16px}.btn{background:#22c55e;color:#04150a}.btn.alt{background:#1c2b21;color:#a7f3c0}a{color:#86efac}</style></head><body>
+<style>*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,sans-serif;line-height:1.55}header,main,footer{max-width:1080px;margin:auto;padding:28px 20px}.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:16px}.card{padding:18px;border-radius:14px;animation:rise .5s both}@keyframes rise{from{opacity:0;transform:translateY(8px)}}.btn{display:inline-block;padding:7px 14px;border-radius:999px;text-decoration:none;font-weight:650}.note{font-size:.88em;opacity:.75}h1{font-size:clamp(2rem,5vw,3.2rem);margin:.1em 0}.tag{font-size:1.15rem}body{background:#0a0f0d;color:#d7f0dd;font-family:ui-monospace,Menlo,Consolas,monospace}.kicker{letter-spacing:.2em;text-transform:uppercase;color:#4ade80;font-weight:700}.card,.panel{background:#101814;border:1px solid #1f3a2a}.panel{padding:18px;border-radius:14px;margin-bottom:16px}.btn{background:#22c55e;color:#04150a}.btn.alt{background:#1c2b21;color:#a7f3c0}a{color:#86efac}</style>
+<style id="premium-polish-v2">
+/* premium-polish v2 — glass / gradient / glow layer; presentation only */
+:root{
+  --pp-accent:#6366f1; --pp-accent2:#14b8a6; --pp-accent3:#f59e0b;
+  --pp-ring:rgba(99,102,241,.55); --pp-line:rgba(127,140,170,.32);
+  --pp-shadow:0 18px 45px rgba(2,6,23,.16),0 4px 14px rgba(2,6,23,.10);
+  --pp-shadow-hover:0 26px 60px rgba(2,6,23,.22),0 8px 22px rgba(99,102,241,.18);
+  --pp-mx:50vw; --pp-my:18vh;
+}
+html{scroll-behavior:smooth}
+body{position:relative;text-rendering:optimizeLegibility;-webkit-font-smoothing:antialiased}
+body::before{
+  content:"";position:fixed;inset:0;z-index:9998;pointer-events:none;
+  background:
+    radial-gradient(560px circle at var(--pp-mx) var(--pp-my),rgba(99,102,241,.14),rgba(20,184,166,.06) 42%,transparent 68%),
+    radial-gradient(900px 480px at 85% -10%,rgba(20,184,166,.10),transparent 60%),
+    radial-gradient(820px 460px at -10% 105%,rgba(245,158,11,.09),transparent 60%);
+}
+::selection{background:rgba(99,102,241,.32)}
+h1,h2,h3{letter-spacing:-.015em;text-wrap:balance}
+p,li{line-height:1.65}
+a{transition:color .2s ease,opacity .2s ease}
+a:hover{opacity:.86}
+/* glass cards / panels / panes */
+.card,.panel,.pane,.stat,.result,.col,.toolbar,.addbar,.editor,article{
+  border:1px solid var(--pp-line)!important;border-radius:18px!important;
+  box-shadow:var(--pp-shadow),inset 0 1px 0 rgba(255,255,255,.28)!important;
+  backdrop-filter:blur(14px) saturate(1.25);-webkit-backdrop-filter:blur(14px) saturate(1.25);
+  transition:transform .25s ease,box-shadow .25s ease,border-color .25s ease;
+}
+.card:hover,.panel:hover,.stat:hover,.result:hover,article:hover{
+  transform:translateY(-3px);box-shadow:var(--pp-shadow-hover),inset 0 1px 0 rgba(255,255,255,.35)!important;
+  border-color:rgba(99,102,241,.45)!important;
+}
+/* buttons */
+button,.btn,input[type="button"],input[type="submit"],input[type="reset"]{
+  border-radius:12px!important;cursor:pointer;
+  box-shadow:0 6px 18px rgba(2,6,23,.14),inset 0 1px 0 rgba(255,255,255,.30);
+  transition:transform .18s ease,box-shadow .18s ease,filter .18s ease,background-color .18s ease;
+}
+button:hover,.btn:hover,input[type="button"]:hover,input[type="submit"]:hover{
+  transform:translateY(-2px);filter:brightness(1.07) saturate(1.08);
+  box-shadow:0 12px 28px rgba(99,102,241,.28),inset 0 1px 0 rgba(255,255,255,.35);
+}
+button:active,.btn:active{transform:translateY(0) scale(.985)}
+button.primary,.btn.primary,.primary{
+  background-image:linear-gradient(135deg,var(--pp-accent),#8b5cf6 55%,var(--pp-accent2))!important;
+  color:#fff!important;border-color:transparent!important;
+  text-shadow:0 1px 2px rgba(2,6,23,.35);
+}
+button:disabled,.btn:disabled{opacity:.55;cursor:not-allowed;transform:none;filter:grayscale(.3)}
+/* inputs */
+input,select,textarea{
+  border-radius:12px!important;border:1px solid var(--pp-line)!important;
+  box-shadow:inset 0 1px 3px rgba(2,6,23,.08);
+  transition:border-color .2s ease,box-shadow .2s ease,background-color .2s ease;
+}
+input:hover,select:hover,textarea:hover{border-color:rgba(99,102,241,.5)!important}
+input:focus,select:focus,textarea:focus{
+  outline:none!important;border-color:var(--pp-accent)!important;
+  box-shadow:0 0 0 4px var(--pp-ring),0 8px 24px rgba(99,102,241,.18)!important;
+}
+:focus-visible{outline:3px solid var(--pp-ring)!important;outline-offset:3px;border-radius:8px}
+label{font-weight:600;letter-spacing:.01em}
+::placeholder{opacity:.62}
+/* tables + canvas + code */
+table{border-collapse:separate;border-spacing:0;overflow:hidden;border-radius:14px;
+  box-shadow:var(--pp-shadow)}
+th{background-image:linear-gradient(135deg,rgba(99,102,241,.20),rgba(20,184,166,.16));
+  letter-spacing:.04em;text-transform:uppercase;font-size:.82em}
+th,td{border-bottom:1px solid var(--pp-line);padding:.65em .8em}
+tbody tr{transition:background-color .18s ease}
+tbody tr:hover{background:rgba(99,102,241,.09)}
+canvas{border-radius:16px!important;border:1px solid var(--pp-line);
+  box-shadow:var(--pp-shadow),inset 0 1px 0 rgba(255,255,255,.25);max-width:100%;height:auto}
+pre,code{border-radius:12px}
+pre{box-shadow:inset 0 1px 4px rgba(2,6,23,.12);scrollbar-width:thin}
+img,video,svg{max-width:100%}
+img{border-radius:14px}
+/* scrollbar */
+*{scrollbar-width:thin;scrollbar-color:rgba(99,102,241,.65) transparent}
+::-webkit-scrollbar{width:10px;height:10px}
+::-webkit-scrollbar-track{background:transparent}
+::-webkit-scrollbar-thumb{border-radius:99px;border:2px solid transparent;background-clip:padding-box;
+  background-image:linear-gradient(180deg,var(--pp-accent),var(--pp-accent2))}
+::-webkit-scrollbar-thumb:hover{background-image:linear-gradient(180deg,#818cf8,#2dd4bf)}
+/* entrance + micro animation */
+@keyframes pp-rise{from{opacity:0;transform:translateY(14px)}to{opacity:1;transform:none}}
+main,.wrap,.hero,.grid{animation:pp-rise .55s cubic-bezier(.22,.8,.32,1) both}
+.card,.stat,.result{animation:pp-rise .5s cubic-bezier(.22,.8,.32,1) both}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;
+    transition-duration:.01ms!important;scroll-behavior:auto!important}
+}
+/* responsive */
+@media (max-width:760px){
+  body{overflow-x:hidden}
+  h1{font-size:clamp(1.7rem,8vw,2.4rem)!important;line-height:1.12}
+  .card,.panel,.pane,.stat,.result{border-radius:15px!important}
+  button,.btn{min-height:44px}
+  input,select,textarea{font-size:16px!important} /* prevents iOS focus zoom */
+  table{display:block;overflow-x:auto;-webkit-overflow-scrolling:touch}
+  .grid{grid-template-columns:1fr!important}
+}
+@media print{
+  body::before{display:none!important}
+  .card,.panel,.pane,.stat,.result,table,canvas{box-shadow:none!important;backdrop-filter:none!important}
+  button,.btn{display:none!important}
+}
+</style>
+<script id="premium-polish-v2-pointer">
+(function(){var r=document.documentElement,t=false;
+function move(e){if(t)return;t=true;requestAnimationFrame(function(){
+r.style.setProperty('--pp-mx',e.clientX+'px');r.style.setProperty('--pp-my',e.clientY+'px');t=false;});}
+window.addEventListener('pointermove',move,{passive:true});})();
+</script>
+</head><body>
 <header><p class="kicker">Shimran Alam</p><h1>InfernoXBT Toolkit</h1><p class="tag">Trading screens, a payoff sandbox, and the long-term playbook.</p><p class="intro">This repository holds the InfernoXBT trading toolkit. The dashboard preview is live below; the related finance projects are linked honestly — repository links where a browser preview is not published yet.</p>
 <p class="links"><a href="https://github.com/shimrana00-ux/infernoxbt1">Repository</a> · <a href="https://shimrana00-ux.github.io/">All projects</a></p></header>
 <main><section class="panel"><h2>How I use this shelf</h2><p>InfernoXBT is where I watch the tape; the sandbox is where I test an idea before it costs anything; the playbook is where the long-term dividend plan lives. Start with the live dashboard, then read the code behind it in this repository.</p></section><section class="grid"><article class="card"><h3>InfernoXBT</h3><p>The trading dashboard itself — charts and market panels in the browser.</p><p class="links"><a class="btn" href="https://shimrana00-ux.github.io/infernoxbt/">Open live dashboard</a> <a href="https://github.com/shimrana00-ux/infernoxbt">Source</a></p></article><article class="card"><h3>Option Sandbox</h3><p>A sandbox for exploring option payoffs before risking real money.</p><p class="links"><a class="btn alt" href="https://github.com/shimrana00-ux/option-sandbox">View repo</a></p><p class="note">Browser preview is not published yet — the code is in the repository.</p></article><article class="card"><h3>Wealth Playbook Toolkit</h3><p>Dividend and portfolio planning tools, including an income calculator.</p><p class="links"><a class="btn alt" href="https://github.com/shimrana00-ux/wealth-playbook-toolkit">View repo</a></p><p class="note">Browser preview is not published yet — the code is in the repository.</p></article><article class="card"><h3>APEX STACK</h3><p>Not finance — the stacker game that shares the shelf. Live and playable.</p><p class="links"><a class="btn" href="https://shimrana00-ux.github.io/apex-stack/">Play live</a> <a href="https://github.com/shimrana00-ux/apex-stack">Source</a></p></article></section></main>
